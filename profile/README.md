@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="caps_banner.png" alt="CAPS LAB — Computational & AI Political Science Lab, Prague" width="100%">
+  <img src="caps_header.png" alt="CAPS LAB — Computational & AI Political Science Lab, Prague" width="100%">
 </p>
 
 **Computational & AI Political Science Lab** · Institute of Political Studies, Faculty of Social Sciences, Charles University, Prague
