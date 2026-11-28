@@ -6,9 +6,7 @@
 
 Text-as-data, NLP and large language models for empirical political science.
 
-| | |
-|---|---|
-| **Corpora** | Multilingual news, parliamentary and platform text |
-| **Validation** | LLM measurement checked against human coders |
-| **Discourse** | Issue salience and framing, across countries and time |
-| **Open tools** | Data, code and static explorers anyone can reuse |
+- **Corpora** — multilingual news, parliamentary and platform text
+- **Validation** — LLM measurement checked against human coders
+- **Discourse** — issue salience and framing, across countries and time
+- **Open tools** — data, code and static explorers anyone can reuse
